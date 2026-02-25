@@ -1,0 +1,354 @@
+/* Mobile base
+
+/* Landscape */
+/* @media only screen and (orientation: landscape) { } */
+
+/* Tablet */
+/* @media only screen and (min-width: 768px) { } */
+
+/* PC */
+/* @media only screen and (min-width: 1080px) { } */
+
+
+
+
+
+@media only screen and (orientation: landscape) {
+
+    header {
+        height: 80px;
+        padding: 10px 30px;
+
+        img {
+            width: 120px;
+            height: auto;
+        }
+    }
+
+
+    main {
+        padding: 0;
+
+        .section1 {
+            h2 {
+                font-size: 2.5rem;
+            }
+
+            p {
+                font-size: 0.9rem;
+            }
+
+        }
+    }
+
+    .section2 {
+        h2 {
+            font-size: 2.5rem;
+        }
+
+        .all-cars {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            .car-card {
+                margin: 20px;
+                width: 100%;
+                max-width: 420px;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+
+            }
+        }
+    }
+    .buscar {
+        button {
+            width: 100% !important;
+            
+
+        }
+    }
+}
+
+
+@media only screen and (min-width: 768px) {
+    header {
+        height: 100px;
+        padding: 10px 30px;
+
+        img {
+            width: 120px;
+            height: auto;
+        }
+    }
+
+    main {
+        padding: 0;
+
+        .section1 {
+            h2 {
+                font-size: 4rem;
+            }
+
+            p {
+                font-size: 1.1rem;
+            }
+
+        }
+
+    }
+
+    .buscar-container {
+
+        select,
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+    }
+
+    .buscar {
+        button {
+            width: 20%;
+            font-size: 1.2rem;
+        }
+    }
+
+
+
+    .section2 {
+        h2 {
+            font-size: 3.5rem;
+        }
+
+        .all-cars {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            .car-card {
+                margin: 20px;
+                width: 100%;
+                max-width: 650px;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+
+            }
+
+
+        }
+    }
+
+    
+
+}
+
+
+
+
+
+@media only screen and (min-width: 1080px) {
+
+
+    header {
+        height: 100px;
+        padding: 0 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        img {
+            width: 120px;
+            height: auto;
+        }
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+
+            ul,
+            button {
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                color: var(--light-bg);
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                list-style: none;
+                font-weight: 900;
+
+                a {
+                    text-decoration: none;
+                    color: inherit;
+                    transition: transform 0.3s ease;
+
+                    &:hover {
+                        text-decoration: underline;
+                        color: var(--accent);
+                    }
+
+
+                }
+            }
+
+        }
+
+
+
+        i {
+            display: none !important;
+        }
+
+
+
+    }
+
+    .navigation button {
+        margin-right: 30px;
+        justify-content: center;
+        background-color: var(--accent);
+        color: #fff;
+        padding: 10px 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 700;
+        height: 45px;
+        width: 100px;
+        transition: transform 0.3s ease;
+
+        &:hover {
+            background-color: var(--light-bg);
+            color: var(--accent);
+        }
+
+        &:active {
+            background-color: var(--accent);
+            color: var(--light-bg);
+        }
+
+
+
+    }
+
+    .buscar-container {
+        border-radius: 10px;
+        font-size: 1.5rem;
+        height: 100px;
+        border: 1px solid var(--accent);
+        box-shadow: 0 8px 50px #d0e1e4;
+
+        padding: 10px 20px;
+        align-items: center;
+
+        display: flex;
+        flex-direction: row ;
+        justify-content: center;
+       
+        gap: 80px;
+
+        select,
+        input {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            width: 100%;
+
+            background: transparent;
+            font-size: 1.1rem;
+            padding: 8px 12px;
+            
+            border: 0.5px solid var(--primary);
+
+
+
+
+        }
+
+    }
+
+    .buscar {
+        button {
+            background-color: var(--accent);
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 700;
+            height: 45px;
+            width: 100px;
+            transition: transform 0.3s ease;
+
+            &:hover {
+                background-color: var(--primary);
+                color: var(--light-bg);
+            }
+
+            &:active {
+                background-color: var(--accent);
+                color: var(--light-bg);
+            }
+
+        }
+    }
+
+    .all-cars {
+
+   
+        flex-direction: row !important;
+        align-items: stretch !important;
+        gap: 25px;
+        flex-wrap: nowrap !important;
+
+    }
+
+    .car-card {
+        flex: 1;
+        &:hover {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        transform: scale(1.05);
+
+    }
+
+    img {
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        border-bottom-left-radius: 0%;
+        border-bottom-right-radius: 0%;
+        width: 450px;
+        height: auto;
+
+    }
+
+    }
+
+    main {
+        max-width: 1600px;
+        margin: 0 auto;
+    }
+
+
+}
+
+
+.Lugar-de-recogida,
+.fecha-de-recogida,
+.fecha-de-devolucion {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
